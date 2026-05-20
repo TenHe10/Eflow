@@ -1,0 +1,6 @@
+val:
+  split: val
+  batch_size: 32
+  workers: 0
+  output_dir: outputs/val
+  save_confusion: true
